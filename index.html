@@ -153,11 +153,11 @@
     <h1>Pomodoro Timer</h1>
 
     <div class="mode-tabs">
-      <button id="focusBtn" class="mode-btn active" type="button">Focus (25 min)</button>
+      <button id="focusBtn" class="mode-btn active" type="button">Focus (15 min)</button>
       <button id="breakBtn" class="mode-btn" type="button">Short Break (5 min)</button>
     </div>
 
-    <div id="timerDisplay" class="timer-display">25:00</div>
+    <div id="timerDisplay" class="timer-display">15:00</div>
     <p id="statusText" class="status-text">Time to focus!</p>
 
     <div class="controls">
@@ -165,11 +165,13 @@
       <button id="pauseBtn" class="ctrl-btn btn-secondary" type="button" disabled>Pause</button>
       <button id="resetBtn" class="ctrl-btn btn-secondary" type="button">Reset</button>
     </div>
+
+    <footer style="margin-top: 20px; color: var(--muted-text);">Hung</footer>
   </main>
 
   <script>
     // === 3. JS: Timer Settings & Logic ===
-    const FOCUS_MINUTES = 25;
+    const FOCUS_MINUTES = 15;
     const BREAK_MINUTES = 5;
 
     let currentMode = "focus";
