@@ -1,7 +1,7 @@
 # Pomodoro Timer Demo / 番茄鐘示範專案
 
 A clean, single-file Pomodoro Timer web app created for **Week 12 (Fork & Remix with AI)** of the Freshman AI Course.
-這是一個專為大一 AI 課程 **第 12 週（Fork 與 AI 改造實作）** 設計的極簡單一檔案番茄鐘網頁小程式。
+這是一個專為大一 AI 課程 **第 13 週（Fork 與 AI 改造實作）** 設計的極簡單一檔案番茄鐘網頁小程式。
 
 ## Live Demo / 線上展示
 
@@ -10,7 +10,7 @@ A clean, single-file Pomodoro Timer web app created for **Week 12 (Fork & Remix 
 
 ## Features / 功能特色
 
-* **Focus (25 min) & Short Break (5 min)** mode switcher（專注 25 分鐘 / 休息 5 分鐘切換）
+* **Focus (15 min) & Short Break (5 min)** mode switcher（專注 25 分鐘 / 休息 5 分鐘切換）
 * **Start / Pause / Reset** controls（開始 / 暫停 / 重置）
 * Gentle sound notification when the timer finishes（倒數結束柔和提示音）
 * **All-in-One `index.html`**: HTML, CSS, and JavaScript are in a single file with clear landmark comments, making it easy to read and modify with AI（結構、外觀、邏輯全部寫在同一個 `index.html`，方便給 AI 閱讀與修改）
